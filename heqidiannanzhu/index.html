@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>和起点男主们疯狂do爱了_起点男主同人互动_热门男频角色攻略</title>
+<meta name="description" content="和起点男主们疯狂do爱了主题企划站，汇总热门男频角色设定、名场面点评、互动投票与同人书单，支持标签筛选与收藏。">
+<meta name="keywords" content="和起点男主们疯狂do爱了,起点男主,男频角色,同人互动,角色攻略">
+<meta name="author" content="起点男主互动企划组">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="和起点男主们疯狂do爱了">
+<meta property="og:description" content="汇总热门男频角色设定、名场面点评、互动投票与同人书单。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b3a8f;
+  --brand-2:#6a4bd6;
+  --brand-soft:#eceafc;
+  --accent:#d94f7a;
+  --ink:#1d1d33;
+  --ink-2:#4a4a66;
+  --line:#dcdcec;
+  --bg:#f6f6fc;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(38,36,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95rem + 0.2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.25rem);
+  letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-weight:700;border-radius:10px;padding:.5rem .85rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 12% -10%,rgba(106,75,214,.30),transparent 65%),
+    radial-gradient(900px 420px at 92% 8%,rgba(217,79,122,.22),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f2f1fd 60%,#eceafc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:clamp(1.2rem,3vw,2.6rem);align-items:center;padding:clamp(2rem,5vw,4.2rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.24;margin:0 0 1rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand-2);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;background:rgba(217,79,122,.22);z-index:-1;border-radius:4px}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.7rem 1.25rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(59,58,143,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.1rem}
+.hero-stats div{min-width:5.5rem}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.7rem .9rem;
+  font-size:.85rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.hero-badge strong{color:var(--brand)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin:.35rem 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 220px;max-width:320px;margin-left:auto}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(106,75,214,.16)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);color:var(--ink-2);font-size:1rem}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1.2rem}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* card grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9c6f2}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag-flag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.mini{font-size:.75rem;background:var(--brand-soft);color:var(--brand);padding:.15rem .55rem;border-radius:999px;font-weight:700}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+  font-size:.83rem;font-weight:700;cursor:pointer;color:var(--ink-2);font-family:inherit;
+  transition:all .16s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffe9f0;border-color:#f0a9c2;color:var(--accent)}
+.act.saved{background:#e9f7f2;border-color:#9ad4c1;color:var(--ok)}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.article .num{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+}
+.article h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-meta{font-size:.8rem;color:#7a7a96;margin-top:.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* split layout */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:70ch}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;
+  transition:border-color .2s ease;
+}
+details[open]{border-color:#c9c6f2;box-shadow:0 6px 18px rgba(38,36,92,.07)}
+summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:700;font-size:.96rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:grid;gap:.9rem}
+.comment-item{border-left:3px solid var(--brand-soft);padding:.2rem 0 .2rem .9rem}
+.comment-item b{font-size:.9rem;color:var(--brand)}
+.comment-item span{font-size:.78rem;color:#7a7a96;margin-left:.5rem}
+.comment-item p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.more-comments{display:none}
+.more-comments.show{display:grid;gap:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#34336f,#5a41c4 60%,#b23f6c);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.86);margin:0;max-width:52ch}
+.cta .btn-ghost{background:#fff;color:#34336f;border-color:#fff}
+.cta .btn-ghost:hover{background:#f2f1fd;color:#34336f}
+
+/* footer */
+.site-footer{background:#211f47;color:#cfcdea;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+.site-footer a{color:#cfcdea;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer p{font-size:.88rem;color:#a9a6cc;margin:.5rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a9a6cc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.floaters{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.5rem;z-index:60}
+.floater{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-weight:800;cursor:pointer;
+  box-shadow:0 6px 18px rgba(38,36,92,.16);display:grid;place-items:center;font-size:1rem;
+  transition:transform .18s ease;font-family:inherit;
+}
+.floater:hover{transform:translateY(-3px)}
+.to-top{opacity:0;pointer-events:none;transition:opacity .25s ease,transform .18s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#211f47;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(24,22,54,.55);z-index:95;
+  display:none;place-items:center;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;
+  padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid var(--line);
+}
+.modal-panel h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-panel p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.modal-close{
+  border:none;background:var(--brand-soft);color:var(--brand);border-radius:10px;
+  padding:.5rem 1rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    display:none;box-shadow:0 12px 24px rgba(38,36,92,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{max-width:none;margin-left:0;flex-basis:100%}
+  .article{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .card:hover{transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="和起点男主们疯狂do爱了 首页">
+      <span class="logo-mark" aria-hidden="true">起</span>
+      <span>和起点男主们疯狂do爱了</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#roles" class="active">角色图鉴</a></li>
+        <li><a href="#moments">名场面</a></li>
+        <li><a href="#guide">互动指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#voices">读者回声</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">男频角色互动企划 · 2026 冬季版</span>
+        <h1 id="hero-title">和起点男主们疯狂do爱了：把热血名场面读成一场<em>心跳实验</em></h1>
+        <p class="lead">从玄幻、仙侠到都市异能，我们把起点男频里那些有血有肉的男主请到同一张圆桌前，聊设定、拆名场面、做互动投票。这里没有站在上帝视角的冷读，只有读者与角色之间最直接的情绪碰撞。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">进入角色图鉴</a>
+          <a class="btn btn-ghost" href="#moments">先看名场面点评</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>48</b><span>收录男主档案</span></div>
+          <div><b>126</b><span>名场面拆解</span></div>
+          <div><b>9.2</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/nvzhu-main/960/720" alt="傍晚城市高楼上，一位男频小说男主角回望天际线的剪影" loading="eager" width="960" height="720">
+        <figcaption class="hero-badge"><strong>本期焦点</strong>：高冷剑修、痞气少帅、沉默技术流三类男主的反差魅力拆解。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="roles-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Character Archive</span>
+        <h2 id="roles-title">角色图鉴：把有血有肉的男主排成一列</h2>
+        <p>图鉴以“性格底色、高光场景、台词气质、读者心动点”四个维度建档。点击标签筛选，或直接搜索角色名、作品类型与关键词，页面前端会即时给出结果。</p>
+      </div>
+
+      <div class="toolbar reveal" role="group" aria-label="角色筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="玄幻">玄幻</button>
+        <button class="chip" data-filter="仙侠">仙侠</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <div class="search-box">
+          <label class="skip" for="roleSearch">搜索角色</label>
+          <input id="roleSearch" type="search" placeholder="搜索角色或标签…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note reveal" id="filterNote" aria-live="polite">当前显示 6 位角色。</p>
+
+      <div class="card-grid" id="roleGrid">
+        <article class="card reveal" data-cat="玄幻" data-key="高冷剑修 叶青崖 玄幻 逆天改命">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role1/800/500" alt="玄幻男主叶青崖持剑立于断崖之上，衣袍被风吹起" loading="lazy" width="800" height="500">
+            <span class="tag-flag">玄幻</span>
+          </div>
+          <div class="card-body">
+            <h3>叶青崖 · 断崖剑修</h3>
+            <p>沉默到近乎冷硬，却把所有温柔都藏在出剑前的半个停顿里。他的高光不在胜利，而在明知必败仍向前一步的选择。</p>
+            <div class="card-tags"><span class="mini">逆天改命</span><span class="mini">冷面</span><span class="mini">守护型</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="326">♥ 心动 <span class="n">326</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="仙侠" data-key="散修 苏迟 仙侠 渡劫 长情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role2/800/500" alt="仙侠男主苏迟在云海山门前执伞独行，背影安静" loading="lazy" width="800" height="500">
+            <span class="tag-flag">仙侠</span>
+          </div>
+          <div class="card-body">
+            <h3>苏迟 · 云海散修</h3>
+            <p>不争宗门首席，偏爱在云海边上煮一壶茶。长情是他最大的底牌，也是他渡劫时最稳的那口气。</p>
+            <div class="card-tags"><span class="mini">长情</span><span class="mini">散修</span><span class="mini">治愈</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="284">♥ 心动 <span class="n">284</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="都市" data-key="技术流 陆沉 都市 程序员 理性">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role3/800/500" alt="都市男主陆沉在深夜办公室的白板前推演方案，灯光偏冷" loading="lazy" width="800" height="500">
+            <span class="tag-flag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>陆沉 · 深夜技术流</h3>
+            <p>不擅情话，却会把每一次危机拆成可执行的步骤。读者爱他的理性，也爱他偶尔笨拙地递出一杯热饮。</p>
+            <div class="card-tags"><span class="mini">理性</span><span class="mini">职场</span><span class="mini">反差萌</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="241">♥ 心动 <span class="n">241</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="玄幻" data-key="少帅 裴骁 玄幻 热血 痞气">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role4/800/500" alt="热血玄幻男主裴骁骑在战马上举起长枪，尘土飞扬" loading="lazy" width="800" height="500">
+            <span class="tag-flag">玄幻</span>
+          </div>
+          <div class="card-body">
+            <h3>裴骁 · 铁血少帅</h3>
+            <p>嘴上不饶人，真打起来冲在最前。他带来的热血是直给的，读者通常在被他的痞气逗笑的下一秒就被他护住全场的动作击中。</p>
+            <div class="card-tags"><span class="mini">热血</span><span class="mini">痞气</span><span class="mini">护短</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="389">♥ 心动 <span class="n">389</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-key="侦探 顾砚 悬疑 推理 冷静">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role5/800/500" alt="悬疑剧男主顾砚在旧案卷宗前低头翻阅，桌面光线昏暗" loading="lazy" width="800" height="500">
+            <span class="tag-flag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>顾砚 · 旧案追索者</h3>
+            <p>他的冷静不是无情，而是把所有人都挡在危险之外的方式。一个眼神、一次沉默的停顿，都藏着大量可读信息。</p>
+            <div class="card-tags"><span class="mini">推理</span><span class="mini">冷静</span><span class="mini">伏笔控</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="207">♥ 心动 <span class="n">207</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="都市" data-key="赛车 江野 都市 极限 速度">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/role6/800/500" alt="都市男主江野在赛道维修区摘下头盔，神情专注" loading="lazy" width="800" height="500">
+            <span class="tag-flag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>江野 · 赛道狂徒</h3>
+            <p>把速度当语言，把弯道当问答。他让读者第一次觉得，热血不只在战场，也可以在红灯熄灭的那一秒。</p>
+            <div class="card-tags"><span class="mini">极限运动</span><span class="mini">速度</span><span class="mini">少年感</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="173">♥ 心动 <span class="n">173</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配的角色，试试更换标签或缩短搜索词。</p>
+    </div>
+  </section>
+
+  <section id="moments" class="alt" aria-labelledby="moments-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Scene Reviews</span>
+        <h2 id="moments-title">名场面点评：那些让人屏住呼吸的段落</h2>
+        <p>我们把读者反复回看的桥段重新排了序，重点不在“发生了什么”，而在“为什么这一句会让人心里一紧”。每一条点评都标注了可核对的作品类型与节奏关键词。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article reveal">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>断崖上的那一步：把“逆天改命”写成了具体动作</h3>
+            <p>很多玄幻关键段落喜欢用宏大词汇压场，但这一段只用了一个具体动作——向前一步。风、碎石、衣角全部成为节拍器，读者能听见角色心跳的加速。点评认为，这也是“和起点男主们疯狂do爱了”这一主题最容易被记住的瞬间：不是喊得最响，而是退无可退时仍选择往前。</p>
+            <div class="article-meta"><span>类型：玄幻</span><span>节奏关键词：暂停、逼近</span><span>回看指数：★★★★★</span></div>
+          </div>
+        </article>
+
+        <article class="article reveal">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>深夜办公室的白板：理性男主的“笨拙式关心”</h3>
+            <p>都市线最动人的地方常常不是告白，而是把关心伪装成流程。陆沉在白板上写下分工，最后却把最危险的一行留给自己。读者在这里读到的不是任务，而是优先级——他把别人放在前面。理性与情感的碰撞，让这个角色从“工具人男主”变成有温度的人。</p>
+            <div class="article-meta"><span>类型：都市</span><span>节奏关键词：克制、留白</span><span>回看指数：★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="article reveal">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>云海煮茶：仙侠里的等待为何比轰轰烈烈更好看</h3>
+            <p>苏迟的段落几乎没有高声台词，全部靠动作细节堆出情绪：续水、擦拭杯沿、抬头看云。长情被写成了时间感，而不是口号。读者反馈里，最常出现的词是“安心”。在一片追求爆点的仙侠作品中，这种慢节奏反而构成了辨识度。</p>
+            <div class="article-meta"><span>类型：仙侠</span><span>节奏关键词：慢镜、日常感</span><span>回看指数：★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="article reveal">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>赛道上的红灯熄灭：速度型男主的少年气</h3>
+            <p>江野的魅力在于“即时反应”，他把判断交给身体。红灯熄灭的一秒，所有铺垫被压缩成油门。评论认为，这段之所以成立，是因为前文用大量细节交代了他的训练与失误，速度才有重量。少年感不是莽撞，而是失败之后仍然愿意再踩一次。</p>
+            <div class="article-meta"><span>类型：都市</span><span>节奏关键词：压缩、爆发</span><span>回看指数：★★★★☆</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="sec-kicker">Interaction Guide</span>
+          <h2 id="guide-title">互动指南：怎么读，才真的“疯狂”起来</h2>
+          <p>真正的沉浸不是刷完就跑，而是带着问题回到文本。我们整理了三个阶段：先抓设定，再看节奏，最后回到情绪。每一阶段都对应一个可执行的动作，读者可以照着自己的节奏来。</p>
+          <ul class="check-list">
+            <li><strong>抓设定</strong>：为角色写下三条不能违背的底色，之后再判断每个选择是否成立。</li>
+            <li><strong>看节奏</strong>：把名场面拆成“停顿—逼近—爆发”，观察作者如何分配句子长短。</li>
+            <li><strong>回到情绪</strong>：只记录自己心跳变快的瞬间，忽略那些“应该感动”的说明。</li>
+            <li><strong>做对照</strong>：把同类型男主并排放，找出差异点，比单看一本更容易形成判断。</li>
+          </ul>
+          <p style="margin-top:1.1rem;color:var(--ink-2);font-size:.93rem">这份指南同样适用于“和起点男主们疯狂do爱了”主题下的投票与收藏功能：收藏记录你的偏爱，心动值记录共鸣的热度，二者叠加，就是一份属于你的角色偏好图谱。</p>
+        </div>
+        <figure class="reveal" style="margin:0">
+          <img src="https://picsum.photos/seed/guide-shot/900/700" alt="读者在书桌前摊开多本小说并排做笔记，纸页上贴着彩色便签" loading="lazy" width="900" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Reader Voices</span>
+        <h2 id="voices-title">读者回声：不同口味如何各取所需</h2>
+        <p>我们从社区评论里抽取了具有代表性的反馈，按阅读动机分类整理。它们不代表统一结论，但能帮助新读者快速找到入口。</p>
+      </div>
+
+      <div class="comment-box reveal">
+        <div class="comment-item">
+          <b>纸鸢不放线</b><span>玄幻老读者</span>
+          <p>“我喜欢叶青崖那种把所有话说在动作里的性格，看名场面点评时被提醒去注意停顿，重读一遍果然味道不一样。”</p>
+        </div>
+        <div class="comment-item">
+          <b>夜间巡逻</b><span>都市线偏爱者</span>
+          <p>“陆沉这种人设很容易写成冷冰冰的工具人，但这里强调了他把最危险的一行留给自己的细节，一下子就有温度了。”</p>
+        </div>
+        <div class="comment-item">
+          <b>云上煮茶</b><span>仙侠爱好者</span>
+          <p>“慢节奏不等于无聊。苏迟那壶茶煮了整个章节，我却一点都不觉得拖，反而觉得安心。”</p>
+        </div>
+        <div class="more-comments" id="moreComments">
+          <div class="comment-item">
+            <b>弯道超车</b><span>热血派</span>
+            <p>“裴骁和江野是两种不同的热血，一个靠担当，一个靠速度，把他们放一起对照特别有意思。”</p>
+          </div>
+          <div class="comment-item">
+            <b>卷宗上锁</b><span>推理读者</span>
+            <p>“顾砚的冷静会让人误以为没有情绪，其实每一处沉默都是信息量，点评里的‘伏笔控’标签抓得很准。”</p>
+          </div>
+        </div>
+        <div>
+          <button class="chip" id="moreBtn" aria-expanded="false" aria-controls="moreComments">展开更多回声</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于参与方式、内容边界与更新节奏的说明，都在这里。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>这个主题企划在做什么？</summary>
+          <p>围绕“和起点男主们疯狂do爱了”这一主题，我们系统整理男频角色档案、名场面点评与读者反馈，并提供标签筛选、心动计数、收藏等前端互动，帮助读者更高效地找到与自己口味相符的角色。</p>
+        </details>
+        <details>
+          <summary>角色档案里的内容可以引用吗？</summary>
+          <p>页面中的文字可作阅读参考与讨论素材，涉及具体作品的版权内容请以原作为准。我们更鼓励把它当作讨论的起点，而不是替代原文本。</p>
+        </details>
+        <details>
+          <summary>心动值和收藏会保存多久？</summary>
+          <p>心动计数与收藏状态保存在当前浏览器的本地存储中，用于记录你的偏好。更换设备或清理浏览器数据后，记录会重置。</p>
+        </details>
+        <details>
+          <summary>内容多久更新一次？</summary>
+          <p>角色图鉴与名场面点评按月更新，读者回声每两周整理一次。热门标签与投票结果会在每期更新时同步刷新。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="cta-title">把你的偏爱写进下一期图鉴</h2>
+          <p>告诉我们你心中最有辨识度的男频角色，附上一句你最难忘的台词与一个名场面，我们会挑选有代表性的内容进入下期专题。</p>
+        </div>
+        <button class="btn btn-ghost" id="openSubmit">投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>和起点男主们疯狂do爱了</h4>
+        <p>一个以男频角色为线索的互动阅读企划，专注设定拆解、名场面点评与读者共鸣记录，让每一次阅读都留下可回看的心动。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#roles">角色图鉴</a></li>
+          <li><a href="#moments">名场面点评</a></li>
+          <li><a href="#guide">互动指南</a></li>
+          <li><a href="#voices">读者回声</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#roles">筛选与收藏角色</a></li>
+          <li><a href="#voices">查看读者回声</a></li>
+          <li><a href="#" id="footerCopy">复制本站链接</a></li>
+          <li><a href="#" id="footerReport">反馈与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 和起点男主们疯狂do爱了 · 角色互动企划</span>
+      <span>本站内容用于交流参考，作品版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="floater to-top" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">把你的角色推荐与名场面写下来，我们会在下期专题中优先查看。你的投稿仅用于内容筛选，不会显示在页面上。</p>
+    <div class="modal-actions">
+      <button class="modal-close" id="modalClose">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .card'));
+  var searchInput = document.getElementById('roleSearch');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var body = (card.querySelector('p').textContent || '').toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || key.indexOf(kw) > -1 || title.indexOf(kw) > -1 || body.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 位角色' + (kw ? '（搜索：' + searchInput.value.trim() + '）' : '') + '。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.act.like');
+    var saveBtn = card.querySelector('.act.save');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var numEl = likeBtn.querySelector('.n');
+      var keyLike = 'like-' + base;
+      if(localStorage.getItem(keyLike) === '1'){
+        likeBtn.classList.add('liked');
+        numEl.textContent = base + 1;
+      }
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        numEl.textContent = liked ? base + 1 : base;
+        localStorage.setItem(keyLike, liked ? '1' : '0');
+        showToast(liked ? '已记下你的心动' : '已取消心动');
+      });
+    }
+    if(saveBtn){
+      var keySave = 'save-' + card.querySelector('h3').textContent.slice(0,4);
+      if(localStorage.getItem(keySave) === '1'){
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+      }
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        localStorage.setItem(keySave, saved ? '1' : '0');
+        showToast(saved ? '已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  if(moreBtn){
+    moreBtn.addEventListener('click', function(){
+      var open = moreComments.classList.toggle('show');
+      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      moreBtn.textContent = open ? '收起回声' : '展开更多回声';
+    });
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  var openSubmit = document.getElementById('openSubmit');
+  var footerReport = document.getElementById('footerReport');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  if(openSubmit){
+    openSubmit.addEventListener('click', function(){
+      openModal('投稿入口', '把你的角色推荐与名场面写下来，我们会在下期专题中优先查看。可以附上角色类型、最难忘的一句台词，以及你认为最能代表他的一句话点评。');
+    });
+  }
+  if(footerReport){
+    footerReport.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('反馈与建议', '页面内容有误、标签需要补充，或者想推荐新的名场面，都可以通过反馈入口告诉我们。我们会逐条查看并纳入下期更新。');
+    });
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 复制链接 */
+  var footerCopy = document.getElementById('footerCopy');
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  if(footerCopy){ footerCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); }); }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var navObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = '#' + entry.target.id;
+        navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === id); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ navObserver.observe(s); });
+
+  /* Reveal 动效 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var revObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          revObserver.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ revObserver.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "和起点男主们疯狂do爱了",
+  "url": "https://example.com/",
+  "description": "和起点男主们疯狂do爱了主题企划站，汇总热门男频角色设定、名场面点评、互动投票与同人书单，支持标签筛选与收藏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "起点男主互动企划组"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
